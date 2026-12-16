@@ -294,14 +294,59 @@ nav#nav .cats.acc>.exs button{min-height:46px;padding:8px 12px;border-radius:12p
 .setlist{display:grid;gap:6px;margin:8px 0}.setrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.setn{flex:1 1 140px}.conf{margin:0 0 8px;padding-left:18px}#teachnav[hidden]{display:none!important}body.focus .appbar,body.focus .hero,body.focus .toolbar,body.focus #welcome,body.focus #dash,body.focus #lvlbar,body.focus #plan,body.focus .side,body.focus .keys,body.focus #stick,body.focus .skip{display:none!important}body.focus .layout{display:block}body.focus main{margin-top:0!important;padding-top:16px}.wk{margin-top:8px}.wk select{margin-left:4px}.lvlbar>summary,.dmore>summary{cursor:pointer;font-weight:700}.dmore{margin-top:10px}.dmore>summary{font-weight:600;color:var(--mute2,#556);padding:6px 0}
 body.seen .hero .eyebrow,body.seen .hero .sub{display:none}body.seen .hero{padding-top:18px;padding-bottom:70px}body.seen #startbtn{margin-top:4px;padding:8px 16px;font-size:15px}body main#main{margin-top:22px!important}.hero{padding-bottom:30px!important}body.seen .hero{padding-bottom:22px!important}
 @media(max-width:699px){#smartinfo{display:none}.keys{display:none}.toolbar{margin-bottom:12px!important}}
-body[data-role=lehrer] .toolbar,body[data-role=lehrer] #goal,body[data-role=lehrer] .dmore{display:none!important}.msec{margin:12px 0}.msec>summary{cursor:pointer;font-weight:700;font-size:1.05em;padding:6px 0}.leave{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;margin:0 0 12px;background:var(--card,#fff);border:1px solid var(--line,#d5d9e8);border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.08)}.leave[hidden]{display:none}.leave span{font-weight:700}.leave .btn{margin:0}body.fxset .leave{display:none!important}</style>
+body[data-role=lehrer] .toolbar,body[data-role=lehrer] #goal,body[data-role=lehrer] .dmore{display:none!important}.msec{margin:12px 0}.msec>summary{cursor:pointer;font-weight:700;font-size:1.05em;padding:6px 0}.leave{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;margin:0 0 12px;background:var(--card,#fff);border:1px solid var(--line,#d5d9e8);border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.08)}.leave[hidden]{display:none}.leave span{font-weight:700}.leave .btn{margin:0}body.fxset .leave{display:none!important}
+.hgrid{display:grid;grid-template-columns:1fr;gap:26px;align-items:center}
+.hero h1{font-size:clamp(36px,6.2vw,62px);line-height:1.02;letter-spacing:-.03em;margin:0 0 14px}
+.hero .sub{max-width:52ch;font-size:18px;line-height:1.5}
+.hcta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.hcta .heroBtn{margin-top:0}
+.heroBtn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}.heroBtn.ghost:hover{background:rgba(255,255,255,.1)}
+.hseen{display:none}body.seen .hseen{display:inline-block}body.seen .hnew,body.seen .hfacts,body.seen .hdemo{display:none!important}
+.hfacts{margin:16px 0 0;font-size:14.5px;color:rgba(255,255,255,.72)}
+.hdemo{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:22px;padding:22px 22px 18px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.hq{margin:0 0 14px;font:700 19px/1.2 var(--fd);color:#fff}
+.hplay{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:8px 22px 8px 10px;border:0;border-radius:999px;background:var(--gold);color:#1a1f4d;font:700 16px var(--fb);cursor:pointer}
+.hplay svg{width:38px;height:38px;padding:8px;border-radius:50%;background:#1a1f4d;color:var(--gold)}
+.hplay.on svg{animation:hpulse 1.3s ease-out infinite}@keyframes hpulse{0%{box-shadow:0 0 0 0 rgba(26,31,77,.55)}100%{box-shadow:0 0 0 14px rgba(26,31,77,0)}}
+.hplay:focus-visible,.hans button:focus-visible,.hlink:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.hans{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.hans[hidden]{display:none}
+.hans button{min-height:48px;border-radius:14px;border:1.5px solid rgba(255,255,255,.6);background:transparent;color:#fff;font:700 17px var(--fb);cursor:pointer}.hans button:hover{background:rgba(255,255,255,.12)}
+.hfb{min-height:1.4em;margin:12px 0 10px;font-weight:600;color:#fff}.hfb.ok::before{content:"✓ ";color:#7ee2b8}.hfb.bad::before{content:"✗ ";color:#ffb3c4}
+.hkeys{position:relative;height:64px;display:grid;grid-template-columns:repeat(14,1fr);gap:2px;border-radius:8px;overflow:hidden}
+.hkeys .wk{background:#f3f4fb;border-radius:0 0 5px 5px;transition:background .25s}.hkeys .bk{position:absolute;top:0;width:calc(100% / 28);height:60%;background:#151b45;border-radius:0 0 4px 4px;z-index:1;transition:background .25s}
+.hkeys .wk.on{background:var(--gold)}.hkeys .bk.on{background:#c98a1e}
+.hrow{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px}.hlink{background:none;border:0;padding:6px 0;color:#fff;font:600 15px var(--fb);text-decoration:underline;text-underline-offset:3px;cursor:pointer}.hlink[hidden]{display:none}
+@media(min-width:880px){.hgrid{grid-template-columns:minmax(0,1.3fr) minmax(300px,.85fr);gap:48px}body:not(.seen) .hero .motif{display:none}}
+@media(prefers-reduced-motion:reduce){.hplay.on svg{animation:none}.hkeys i{transition:none}}
+body.seen .hero h1{font-size:clamp(30px,4.6vw,44px);margin-bottom:6px}
+.foot>.wbtn{border:1.5px solid var(--line);border-radius:999px;padding:6px 16px;margin-left:6px;text-decoration:none;color:var(--ink);font-weight:600}
+.legal h2{scroll-margin-top:calc(var(--abh,0px) + 14px);margin-top:28px}.legal h2:first-of-type{margin-top:8px}.legal h3{font-size:16px;margin:16px 0 4px}.legal p{line-height:1.6}
+.lgtoc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}.lgtoc button{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:5px 12px;font:inherit;font-size:14px;cursor:pointer}
+mark.todo{background:#ffe08a;color:#3a2a00;border-radius:4px;padding:0 4px}
+.lgform{border:1px dashed var(--line);border-radius:12px;padding:4px 16px;margin:8px 0;background:var(--paper)}
+.coplans{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:8px 0 14px;max-width:560px}
+.coplan{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:14px 16px;border:2px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer}.coplan.on{border-color:var(--acc);background:var(--sel)}.copr{font:800 26px/1.15 var(--fd)}
+.cosum{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:6px 0 12px;max-width:640px}.cosum dt{font-weight:700}.cosum dd{margin:0}
+.cochk{display:flex;gap:10px;align-items:flex-start;margin:10px 0;max-width:640px;line-height:1.5;cursor:pointer}.cochk input{width:20px;height:20px;flex:none;margin-top:2px}
+.wrf{display:grid;gap:4px;margin:10px 0;max-width:440px}.wrf span{font-weight:600}.wrf input,.wrf select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.wrtxt{white-space:pre-wrap;font:14px/1.5 var(--fb);background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px;max-width:640px}
+.welc,#welcome{scroll-margin-top:calc(var(--abh,0px) + 14px)}.abobox{margin:12px 0;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}.abobox h3{margin:0 0 4px}
+@media(max-width:560px){.cosum{grid-template-columns:1fr}.cosum dd{margin-bottom:6px}}
+</style>
 </head>
 <body>
 <div class="appbar" id="appbar"><div class="abin"><a class="brand" href="#" id="brand" aria-label="Gehörbildung üben, nach oben"><span aria-hidden="true">♪</span> Gehörbildung</a>
 <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="amenu">Menü</button>
 <div class="amenu" id="amenu" role="navigation" aria-label="Hauptmenü"><div class="dd"><button type="button" id="ddbtn" aria-expanded="false" aria-controls="ddlist">Übungen ▾</button><div class="ddl" id="ddlist" hidden></div></div><button type="button" data-a="heute">Heute üben</button><button type="button" data-a="plan">Lernplan</button><button type="button" data-a="karten">Lernkarten</button><button type="button" data-a="stat">Statistik</button><button type="button" data-a="start">Erste Schritte</button><button type="button" data-a="hilfe">Hilfe</button><button type="button" data-a="feedback">Feedback</button><button type="button" data-a="kurse">Kurse</button><button type="button" data-a="lizenz">Lizenzen</button><button type="button" data-a="lehrer" id="teachnav" hidden>Lehrer</button><button type="button" data-a="konto" id="acctnav">Anmelden</button><button type="button" id="themebtn" aria-label="Darstellung wechseln"></button></div></div></div>
-<header class="hero"><svg class="motif" viewBox="0 0 520 130" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="1.6" fill="none"><line x1="0" x2="520" y1="30" y2="30"/><line x1="0" x2="520" y1="45" y2="45"/><line x1="0" x2="520" y1="60" y2="60"/><line x1="0" x2="520" y1="75" y2="75"/><line x1="0" x2="520" y1="90" y2="90"/><line x1="40" x2="40" y1="30" y2="90"/></g><g fill="currentColor"><ellipse cx="150" cy="75" rx="9" ry="6.2" transform="rotate(-20 150 75)"/><ellipse cx="205" cy="60" rx="9" ry="6.2" transform="rotate(-20 205 60)"/><ellipse cx="260" cy="67.5" rx="9" ry="6.2" transform="rotate(-20 260 67.5)"/><ellipse cx="315" cy="45" rx="9" ry="6.2" transform="rotate(-20 315 45)"/><ellipse cx="400" cy="60" rx="9" ry="6.2" transform="rotate(-20 400 60)"/><rect x="157.5" y="30" width="3" height="45"/><rect x="212.5" y="15" width="3" height="45"/><rect x="267.5" y="22.5" width="3" height="45"/><rect x="322.5" y="0" width="3" height="45"/><rect x="407.5" y="15" width="3" height="45"/><polygon points="157.5,30 325.5,0 325.5,9 157.5,39"/><polygon points="157.5,48 211,38 211,46 157.5,56" opacity="0"/></g></svg><div class="in"><p class="eyebrow">Schularbeit Musik</p><h1>Gehörbildung üben</h1>
-<p class="sub">Gehörbildung für Musikschule, Musikgymnasium und Uni. Wähle unten dein Thema und deine Stufe, Töne an, Kopfhörer oder Lautsprecher bereithalten.</p><button type="button" id="startbtn" class="heroBtn">Erste Schritte: So funktioniert die Seite</button></div></header>
+<header class="hero"><svg class="motif" viewBox="0 0 520 130" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="1.6" fill="none"><line x1="0" x2="520" y1="30" y2="30"/><line x1="0" x2="520" y1="45" y2="45"/><line x1="0" x2="520" y1="60" y2="60"/><line x1="0" x2="520" y1="75" y2="75"/><line x1="0" x2="520" y1="90" y2="90"/><line x1="40" x2="40" y1="30" y2="90"/></g><g fill="currentColor"><ellipse cx="150" cy="75" rx="9" ry="6.2" transform="rotate(-20 150 75)"/><ellipse cx="205" cy="60" rx="9" ry="6.2" transform="rotate(-20 205 60)"/><ellipse cx="260" cy="67.5" rx="9" ry="6.2" transform="rotate(-20 260 67.5)"/><ellipse cx="315" cy="45" rx="9" ry="6.2" transform="rotate(-20 315 45)"/><ellipse cx="400" cy="60" rx="9" ry="6.2" transform="rotate(-20 400 60)"/><rect x="157.5" y="30" width="3" height="45"/><rect x="212.5" y="15" width="3" height="45"/><rect x="267.5" y="22.5" width="3" height="45"/><rect x="322.5" y="0" width="3" height="45"/><rect x="407.5" y="15" width="3" height="45"/><polygon points="157.5,30 325.5,0 325.5,9 157.5,39"/><polygon points="157.5,48 211,38 211,46 157.5,56" opacity="0"/></g></svg><div class="in hgrid"><div class="htext"><h1>Dein Gehör, prüfungsfit.</h1>
+<p class="sub">Intervalle, Akkorde, Rhythmus- und Melodiediktate, Harmonielehre und Noten lesen, für Musikschule, Musikgymnasium und Uni. Mit sofortiger Rückmeldung und einem Lernplan bis zur Prüfung.</p>
+<div class="hcta"><button type="button" id="htest" class="heroBtn hnew">Einstufungstest starten</button><button type="button" id="hheute" class="heroBtn hseen">Heute üben</button><button type="button" id="startbtn" class="heroBtn ghost">So funktioniert die Seite</button></div>
+<p class="hfacts">40 Übungen in 6 Stufen, von der Musikschule bis zur Uni. Der Einstufungstest ist immer kostenlos.</p></div>
+<div class="hdemo" id="hdemo" role="group" aria-labelledby="hq"><p class="hq" id="hq">Hörprobe: Dur oder Moll?</p>
+<button type="button" id="hplay" class="hplay"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><span>Akkord anhören</span></button>
+<div id="hans" class="hans" hidden><button type="button" data-a="dur">Dur</button><button type="button" data-a="moll">Moll</button></div>
+<p id="hfb" class="hfb" role="status" aria-live="polite"></p>
+<div class="hkeys" id="hkeys" aria-hidden="true"></div>
+<div class="hrow"><button type="button" id="hnext" class="hlink" hidden>Nächster Akkord</button><button type="button" id="hmore" class="hlink" hidden>Mehr davon im Einstufungstest</button></div></div></div></header>
 <noscript><section style="max-width:760px;margin:24px auto;padding:0 16px;font:16px/1.5 system-ui,sans-serif"><h1>Gehörbildung üben</h1><p>Gehörbildung online üben: Intervalle, Akkorde, Skalen, Rhythmus- und Melodiediktat, Harmonielehre und Noten lernen. Für Musikschule, Musikgymnasium und Aufnahmeprüfung an der Uni, mit Einstufungstest und Lernplan.</p><p>Diese Seite braucht JavaScript, damit Töne und Übungen funktionieren. Bitte aktiviere JavaScript in deinem Browser.</p></section></noscript>
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <main id="main" tabindex="-1"><div id="leave" class="leave" hidden><span>Übungsmodus</span><button type="button" id="leavebtn" class="btn">Übung verlassen</button></div>
@@ -317,8 +362,8 @@ body[data-role=lehrer] .toolbar,body[data-role=lehrer] #goal,body[data-role=lehr
 <details class="how" id="how" hidden><summary><span class="tipic" aria-hidden="true">💡</span>So geht’s</summary><ol id="howl"></ol></details>
 <section class="card" id="panel" aria-live="polite"></section>
 <div class="score" id="score"></div></div></div>
-<footer class="foot"><button type="button" id="helpbtn" aria-expanded="false" aria-controls="help">Hilfe</button> <button type="button" id="fbbtn">Feedback</button> <button type="button" id="legalbtn" aria-expanded="false" aria-controls="legal">Impressum, Haftungsausschluss und Datenschutz</button>
-<p class="hint" style="margin:10px 0 0">Nur zum Üben. Alle Angaben ohne Gewähr. Es gilt der <a href="#legal" onclick="document.getElementById('legalbtn').click();return false">Haftungsausschluss</a>.</p>
+<footer class="foot"><button type="button" id="helpbtn" aria-expanded="false" aria-controls="help">Hilfe</button> <button type="button" id="fbbtn">Feedback</button> <button type="button" id="legalbtn" data-lg="lg-impressum" aria-expanded="false" aria-controls="legal">Impressum</button> <button type="button" data-lg="lg-agb">AGB</button> <button type="button" data-lg="lg-ruecktritt">Rücktrittsrecht</button> <button type="button" data-lg="lg-datenschutz">Datenschutz</button> <button type="button" class="wbtn" data-widerruf>Vertrag widerrufen</button>
+<p class="hint" style="margin:10px 0 0">Nur zum Üben. Alle Angaben ohne Gewähr. Es gilt der <a href="#lg-haftung" data-lg="lg-haftung">Haftungsausschluss</a>, für das Abo gelten die <a href="#lg-agb" data-lg="lg-agb">AGB</a>.</p>
 <section class="card" id="help" hidden>
 <h2>Hilfe</h2>
 <h3>So fängst du an</h3>
@@ -351,27 +396,103 @@ body[data-role=lehrer] .toolbar,body[data-role=lehrer] #goal,body[data-role=lehr
 <h3>Tastatur</h3>
 <p><kbd>P</kbd> spielt den Ton oder Akkord ab, <kbd>N</kbd> startet eine neue Aufgabe.</p>
 </section>
-<section class="card" id="legal" hidden>
-<h2>Impressum</h2>
-<p>Betreiber: Nikolaus Netzer<br>Anschrift: Allerheiligen, 6020 Innsbruck, Österreich<br>Kontakt: <a href="mailto:gehoerbildungueeben@gmail.com">gehoerbildungueeben@gmail.com</a></p>
-<p>Zweck: nichtkommerzielles Übungsangebot zur Gehörbildung für Schule und Uni.</p>
-<h2>Haftungsausschluss</h2>
-<p>Diese Seite ist ein unentgeltliches Übungsangebot. Alle Inhalte, Aufgaben, Lösungen, Erklärungen, Merkhilfen, Lernpläne, Bewertungen und Notenvorschläge wurden mit Sorgfalt erstellt und werden automatisch erzeugt, können aber Fehler enthalten, unvollständig oder veraltet sein. Es wird keine Gewähr für Richtigkeit, Vollständigkeit, Aktualität und Verfügbarkeit übernommen. Prüfe wichtige Inhalte bitte bei deiner Lehrkraft oder in der Fachliteratur.</p>
+<section class="card legal" id="legal" hidden>
+<nav class="lgtoc" aria-label="Rechtliches"><button type="button" data-lg="lg-impressum">Impressum</button><button type="button" data-lg="lg-agb">AGB</button><button type="button" data-lg="lg-ruecktritt">Rücktrittsrecht</button><button type="button" data-lg="lg-datenschutz">Datenschutz</button><button type="button" data-lg="lg-haftung">Haftungsausschluss</button><button type="button" data-lg="lg-quellen">Klänge und Quellen</button></nav>
+
+<h2 id="lg-impressum" tabindex="-1">Impressum</h2>
+<p>Medieninhaber und Betreiber: Nikolaus Netzer<br>Anschrift: Allerheiligen, 6020 Innsbruck, Österreich <mark class="todo" data-todo>[Straße und Hausnummer ergänzen]</mark><br>E-Mail: <a href="mailto:gehoerbildungueeben@gmail.com">gehoerbildungueeben@gmail.com</a></p>
+<div data-biz="on">
+<p>Unternehmensgegenstand: Betrieb einer Online-Übungsplattform für Gehörbildung und Musiktheorie (Abos für Einzelpersonen, Lizenzen für Schulen und Lehrkräfte)<br>
+Gewerbe: <mark class="todo" data-todo>[Gewerbewortlaut laut Gewerbeanmeldung]</mark>, GISA-Zahl: <mark class="todo" data-todo>[GISA-Zahl]</mark><br>
+Gewerbebehörde: Stadtmagistrat Innsbruck<br>
+Mitglied der Wirtschaftskammer Tirol<br>
+Anwendbare Rechtsvorschriften: Gewerbeordnung, abrufbar unter <a href="https://www.ris.bka.gv.at" target="_blank" rel="noopener">www.ris.bka.gv.at</a><br>
+Umsatzsteuer: Kleinunternehmer, es wird keine Umsatzsteuer verrechnet. Keine UID-Nummer.</p>
+</div>
+<p data-biz="off">Zweck: nichtkommerzielles Übungsangebot zur Gehörbildung für Musikschule, Musikgymnasium und Uni.</p>
+<p>Grundlegende Richtung: Übungen und Informationen zur Gehörbildung und Musiktheorie.</p>
+
+<h2 id="lg-agb" tabindex="-1">Allgemeine Geschäftsbedingungen (AGB)</h2>
+<p class="hint">Stand: Dezember 2026. Diese AGB gelten für das Abo. Für die kostenlose Nutzung gelten nur die Punkte 2, 9, 10 und 11 sinngemäß.</p>
+<h3>1. Anbieter und Geltungsbereich</h3>
+<p>Anbieter ist Nikolaus Netzer, Allerheiligen, 6020 Innsbruck, Österreich, E-Mail <a href="mailto:gehoerbildungueeben@gmail.com">gehoerbildungueeben@gmail.com</a> (im Folgenden „wir“). Diese AGB gelten für alle Verträge über ein Abo auf dieser Website. Abweichende Bedingungen gelten nur, wenn wir ihnen schriftlich zustimmen.</p>
+<h3>2. Leistungen</h3>
+<p>Die Website bietet Übungen zur Gehörbildung und Musiktheorie. Kostenlos sind der Einstufungstest, „Noten lernen“, die Kurse einer Lehrkraft und mit Google-Konto 5 Aufgaben pro Tag in den übrigen Übungen. Mit dem Abo übst du ohne Tageslimit in allen Übungen. Die Aufgaben werden automatisch erzeugt. Ein bestimmter Lernerfolg oder das Bestehen einer Prüfung ist nicht geschuldet.</p>
+<p>Wir dürfen die Website weiterentwickeln, etwa aus technischen Gründen, wegen neuer gesetzlicher Vorgaben oder um sie zu verbessern. Dafür zahlst du nichts extra. Beeinträchtigt eine Änderung deinen Zugang oder die Nutzung mehr als nur geringfügig, informieren wir dich vorher. Du kannst das Abo dann innerhalb von 30 Tagen kostenlos beenden und bekommst den Anteil für die restliche Laufzeit zurück.</p>
+<h3>3. Konto und Voraussetzungen</h3>
+<p>Für das Abo brauchst du ein Google-Konto, mit dem du dich auf der Website anmeldest. Das Abo gilt für dieses Konto und ist persönlich. Du darfst es nicht mit anderen teilen. Minderjährige brauchen für den Abschluss die Zustimmung ihrer Eltern oder Erziehungsberechtigten.</p>
+<h3>4. Vertragsabschluss</h3>
+<p>Du wählst unter „Abo abschließen“ das Monats- oder Jahresabo, bestätigst die AGB und klickst auf „Zahlungspflichtig bestellen“. Danach gibst du auf der Bezahlseite unseres Zahlungsdienstleisters Stripe deine Zahlungsdaten ein und schließt die Bestellung ab. Bis dahin kannst du alle Angaben prüfen und ändern oder den Vorgang abbrechen. Der Vertrag kommt zustande, sobald die Zahlung bestätigt ist. Du bekommst eine Bestätigung per E-Mail. Die Vertragssprache ist Deutsch. Diese AGB kannst du jederzeit auf der Website lesen, speichern und ausdrucken.</p>
+<h3>5. Preise und Zahlung</h3>
+<p>Das Monatsabo kostet 4,99 € pro Monat, das Jahresabo 49,99 € pro Jahr. Das sind Endpreise. Als Kleinunternehmer verrechnen wir keine Umsatzsteuer. Du zahlst jeweils im Voraus für die nächste Laufzeit, über die Zahlungsarten, die Stripe auf der Bezahlseite anbietet.</p>
+<h3>6. Laufzeit, Verlängerung und Kündigung</h3>
+<p>Das Monatsabo läuft einen Monat und verlängert sich jeweils um einen weiteren Monat. Das Jahresabo läuft ein Jahr und verlängert sich jeweils um ein weiteres Jahr. Vor jeder Verlängerung des Jahresabos erinnern wir dich rechtzeitig per E-Mail.</p>
+<p>Du kannst das Abo jederzeit zum Ende der laufenden Laufzeit kündigen, im Konto unter „Abo verwalten oder kündigen“ oder per E-Mail. Bis zum Ende der bezahlten Laufzeit kannst du weiter üben. Das Recht, aus wichtigem Grund fristlos zu kündigen, bleibt für beide Seiten bestehen. Ein wichtiger Grund für uns ist zum Beispiel, wenn ein Konto geteilt oder die Seite missbräuchlich genutzt wird.</p>
+<h3>7. Preisänderungen</h3>
+<p>Neue Preise gelten für ein laufendes Abo nur, wenn du ihnen ausdrücklich zustimmst. Wir fragen dich spätestens einen Monat vor der nächsten Verlängerung. Stimmst du nicht zu, endet das Abo mit Ablauf der bezahlten Laufzeit.</p>
+<h3>8. Rücktrittsrecht</h3>
+<p>Als Verbraucher hast du ein gesetzliches Rücktrittsrecht von 14 Tagen. Die Einzelheiten stehen in der <a href="#lg-ruecktritt" data-lg="lg-ruecktritt">Rücktrittsbelehrung</a>. Du kannst den Rücktritt auch über die Schaltfläche „Vertrag widerrufen“ unten auf jeder Seite erklären.</p>
+<h3>9. Gewährleistung</h3>
+<p>Es gilt die gesetzliche Gewährleistung, insbesondere nach dem Verbrauchergewährleistungsgesetz. Melde Fehler bitte über „Feedback“ oder per E-Mail, damit wir sie beheben können.</p>
+<h3>10. Haftung</h3>
+<p>Wir haften für Vorsatz und grobe Fahrlässigkeit. Für leichte Fahrlässigkeit haften wir nur bei Personenschäden. Zwingende gesetzliche Regeln, etwa nach dem Konsumentenschutzgesetz, bleiben unberührt. Für Daten, die nur in deinem Browser gespeichert sind, haften wir nicht, wenn sie durch das Löschen der Website-Daten verloren gehen.</p>
+<h3>11. Nutzungsrechte</h3>
+<p>Alle Inhalte der Website sind urheberrechtlich geschützt. Du darfst sie für dein eigenes Lernen nutzen. Du darfst sie nicht kopieren, weiterverkaufen oder anderen zugänglich machen und die Website nicht automatisiert auslesen.</p>
+<h3>12. Lizenzen für Schulen und Lehrkräfte</h3>
+<p>Für Lizenzen gelten die Bedingungen im jeweiligen Angebot. Soweit dort nichts geregelt ist, gelten diese AGB sinngemäß.</p>
+<h3>13. Recht und Gerichtsstand</h3>
+<p>Es gilt österreichisches Recht ohne die Verweisungsnormen und ohne das UN-Kaufrecht. Als Verbraucher behältst du den Schutz der zwingenden Regeln des Staates, in dem du lebst. Für Klagen gegen Verbraucher ist das Gericht an deren Wohnsitz zuständig.</p>
+
+<h2 id="lg-ruecktritt" tabindex="-1">Rücktrittsrecht (Widerrufsbelehrung)</h2>
+<h3>Widerrufsrecht</h3>
+<p>Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses.</p>
+<p>Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (Nikolaus Netzer, Allerheiligen, 6020 Innsbruck, Österreich, E-Mail <a href="mailto:gehoerbildungueeben@gmail.com">gehoerbildungueeben@gmail.com</a>) mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das unten stehende Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist. Sie können den Widerruf auch über die Schaltfläche „Vertrag widerrufen“ erklären, die unten auf jeder Seite der Website steht.</p>
+<p>Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.</p>
+<h3>Folgen des Widerrufs</h3>
+<p>Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet.</p>
+<p>Haben Sie verlangt, dass die Dienstleistungen während der Widerrufsfrist beginnen sollen, so haben Sie uns einen angemessenen Betrag zu zahlen, der dem Anteil der bis zu dem Zeitpunkt, zu dem Sie uns von der Ausübung des Widerrufsrechts hinsichtlich dieses Vertrags unterrichten, bereits erbrachten Dienstleistungen im Vergleich zum Gesamtumfang der im Vertrag vorgesehenen Dienstleistungen entspricht.</p>
+<h3>Muster-Widerrufsformular</h3>
+<div class="lgform"><p>(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)</p>
+<p>An Nikolaus Netzer, Allerheiligen, 6020 Innsbruck, Österreich, E-Mail gehoerbildungueeben@gmail.com:</p>
+<p>Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über die Erbringung der folgenden Dienstleistung (*): ______________________</p>
+<p>Bestellt am (*): __________<br>Name des/der Verbraucher(s): __________<br>Anschrift des/der Verbraucher(s): __________<br>Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier): __________<br>Datum: __________</p>
+<p>(*) Unzutreffendes streichen.</p></div>
+<p><button type="button" class="main" data-widerruf>Vertrag widerrufen</button></p>
+
+<h2 id="lg-datenschutz" tabindex="-1">Datenschutzerklärung</h2>
+<h3>Verantwortlicher</h3>
+<p>Nikolaus Netzer, Allerheiligen, 6020 Innsbruck, Österreich, E-Mail <a href="mailto:gehoerbildungueeben@gmail.com">gehoerbildungueeben@gmail.com</a>. Bei Fragen zum Datenschutz schreib bitte an diese Adresse.</p>
+<h3>Aufruf der Website</h3>
+<p>Die Website wird bei Cloudflare (Cloudflare, Inc., USA) gehostet. Beim Aufruf verarbeitet Cloudflare technisch notwendige Daten wie deine IP-Adresse, Datum und Uhrzeit und die aufgerufene Adresse, um die Seite auszuliefern und vor Angriffen zu schützen (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO). Die Seite lädt keine Schriften, Skripte oder Bilder von anderen Anbietern nach, sondern verwendet die Schriften deines Geräts. Ausnahmen sind das optionale Konto und die Bezahlung (siehe unten). Es gibt kein Tracking und kein Google Analytics.</p>
+<h3>Nutzung ohne Konto</h3>
+<p>Ohne Anmeldung werden deine Statistik, dein Tagesziel und deine Einstellungen (Stufe, Bereiche, Hörlimit, Klang) nur im Speicher deines Browsers (Local Storage) auf deinem Gerät abgelegt und nicht an einen Server geschickt. Die Töne werden in deinem Browser erzeugt. Mit „Zurücksetzen“ in der Statistik oder mit dem Löschen der Website-Daten in deinem Browser entfernst du alles wieder. Der Sicherungscode und die QR-Codes unter „Einstellungen“ enthalten deine Daten und liegen nur bei dir, solange du sie nicht weitergibst.</p>
+<p>Sobald eine Übung mit Tageslimit angezeigt wird (auch die beim Öffnen der Seite), fragt die Seite bei Google (Cloud Firestore) ab, ob das Tageslimit gilt. Dabei wird deine IP-Adresse übertragen (berechtigtes Interesse am Betrieb des Tageslimits, Art. 6 Abs. 1 lit. f DSGVO).</p>
+<h3>Google-Konto</h3>
+<p>Du kannst dich freiwillig mit einem Google-Konto anmelden. Dafür nutzt die Seite „Firebase Authentication“ und „Cloud Firestore“ von Google (Google Ireland Limited, Irland, und Google LLC, USA). Die Datenbank liegt in der EU (Region eur3). Verarbeitet werden deine Google-Konto-Kennung, deine E-Mail-Adresse, dein Lernstand (Statistik, Einstellungen, eigene Karten), dein Tageszähler für das Tageslimit, ob du ein Abo hast, sowie technisch notwendige Daten wie die IP-Adresse. Zweck sind die Anmeldung, der Geräteabgleich, das Tageslimit und die Freischaltung des Abos (Vertrag, Art. 6 Abs. 1 lit. b DSGVO). Erst wenn du auf „Anmelden“ klickst, werden Skripte von gstatic.com (Google) geladen. Die Anmeldung ist ab 14 Jahren möglich, jüngere Nutzer brauchen die Zustimmung der Eltern. Mit „Konto und Cloud-Daten löschen“ im Konto-Fenster entfernst du dein Konto und deinen Cloud-Stand dauerhaft.</p>
+<h3>Abo und Bezahlung</h3>
+<p>Für die Bezahlung des Abos nutzen wir Stripe (Stripe Payments Europe, Ltd., Irland). Wenn du auf „Zahlungspflichtig bestellen“ klickst, wirst du auf eine Bezahlseite von Stripe weitergeleitet. Dort gibst du deine Zahlungsdaten direkt bei Stripe ein, wir sehen sie nicht. Wir übermitteln Stripe deine Konto-Kennung und deine E-Mail-Adresse, damit die Zahlung deinem Konto zugeordnet werden kann. Von Stripe erhalten wir deinen Namen, deine E-Mail-Adresse, das Land, das gewählte Abo, Zahlungsbetrag, Datum und Status der Zahlung. Zweck ist die Abwicklung des Vertrags (Art. 6 Abs. 1 lit. b DSGVO) und die Erfüllung steuer- und unternehmensrechtlicher Aufbewahrungspflichten (Art. 6 Abs. 1 lit. c DSGVO). Stripe verarbeitet Zahlungsdaten auch in eigener Verantwortung, etwa zur Betrugsvorbeugung. Mehr dazu in der <a href="https://stripe.com/at/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Stripe</a>.</p>
+<h3>Kurse und Lizenzen</h3>
+<p>Lehrkräfte mit Lizenz können Kurse anlegen. Wer einem Kurs beitritt (mit Google oder als anonymer Gast), gibt ein Kürzel oder einen Vornamen an. Die Lehrkraft sieht dieses Kürzel und die Ergebnisse der Hausübungen (Punkte, Prozent, Datum). Die Daten liegen in Cloud Firestore von Google. Unter „Kurse“ kannst du den Kurs jederzeit verlassen, dann wird dein Eintrag aus der Mitgliederliste entfernt. Verwende keinen vollen Namen. Unter 14 Jahren ist die Zustimmung der Eltern nötig. Für Lizenzen speichert die Seite den Namen der Lizenz, die Laufzeit und die E-Mail-Adressen der berechtigten Lehrkräfte (Vertrag bzw. berechtigtes Interesse an der Verwaltung der Lizenz, Art. 6 Abs. 1 lit. b und f DSGVO).</p>
+<h3>Formulare: Feedback, Lizenzanfrage, Widerruf</h3>
+<p>Wenn du das Feedback-Formular, das Formular „Lizenz anfragen“ oder das Formular „Vertrag widerrufen“ absendest, werden deine Angaben über den Dienst Web3Forms (USA) per E-Mail an uns geschickt. Beim Feedback sind das deine Nachricht und, wenn du das Häkchen setzt, technische Angaben (Version, Stufe, Übung, Bildschirmgröße, Browser). Bei der Lizenzanfrage sind es Name der Schule oder Lehrkraft, E-Mail-Adressen und Anmerkung, beim Widerruf Name, E-Mail-Adresse und die Angaben zum Vertrag. Ohne Klick auf „Absenden“ bzw. „Widerruf bestätigen“ wird nichts übertragen. Wir verwenden die Angaben nur für die jeweilige Anfrage (Art. 6 Abs. 1 lit. b, c und f DSGVO).</p>
+<h3>Mikrofon und MIDI</h3>
+<p>Bei der Übung „Singen und Nachspielen“ wird das Mikrofon nur benutzt, um die Tonhöhe live zu erkennen. Es wird nichts aufgenommen, gespeichert oder übertragen. Ein MIDI-Keyboard wird nur lokal im Browser ausgelesen.</p>
+<h3>Übermittlung in die USA</h3>
+<p>Google, Cloudflare und Stripe sind unter dem EU-US Data Privacy Framework zertifiziert. Wo das nicht greift, stützen wir die Übermittlung auf die Standardvertragsklauseln der EU-Kommission (Art. 46 DSGVO).</p>
+<h3>Speicherdauer</h3>
+<p>Kontodaten speichern wir, bis du dein Konto löschst. Feedback und Anfragen löschen wir, sobald sie erledigt sind. Rechnungs- und Zahlungsdaten bewahren wir sieben Jahre auf, weil das Gesetz es vorschreibt (§ 132 BAO).</p>
+<h3>Deine Rechte</h3>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Schreib uns dafür an die oben genannte E-Mail-Adresse. Wenn du meinst, dass wir deine Daten nicht rechtmäßig verarbeiten, kannst du dich bei der Österreichischen Datenschutzbehörde beschweren (Barichgasse 40–42, 1030 Wien, <a href="https://www.dsb.gv.at" target="_blank" rel="noopener">www.dsb.gv.at</a>).</p>
+
+<h2 id="lg-haftung" tabindex="-1">Haftungsausschluss</h2>
+<p>Alle Inhalte, Aufgaben, Lösungen, Erklärungen, Merkhilfen, Lernpläne, Bewertungen und Notenvorschläge wurden mit Sorgfalt erstellt und werden automatisch erzeugt, können aber Fehler enthalten, unvollständig oder veraltet sein. Prüfe wichtige Inhalte bitte bei deiner Lehrkraft oder in der Fachliteratur.</p>
 <p>Die Simulationen (Schularbeit, Uni-Prüfung, Uni-Aufnahmeprüfungen) sind keine offiziellen Prüfungen und stehen in keiner Verbindung zu Schulen oder Hochschulen. Es wird nicht garantiert, dass echte Prüfungen denselben Aufbau, dieselben Aufgaben, dieselbe Schwierigkeit oder dieselbe Bewertung haben, und auch nicht, dass du durch die Nutzung der Seite eine Prüfung bestehst oder eine Aufnahme erreichst. Maßgeblich sind allein die Angaben der jeweiligen Schule oder Hochschule.</p>
-<p>Die Haftung für Schäden, die aus der Nutzung der Seite oder dem Vertrauen auf ihre Inhalte entstehen, ist im gesetzlich zulässigen Umfang ausgeschlossen. Das gilt nicht für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit und nicht, soweit das Gesetz zwingend etwas anderes vorschreibt, etwa bei Vorsatz oder grober Fahrlässigkeit. Für verlinkte externe Seiten (zum Beispiel die angegebenen Quellen) sind ausschließlich deren Betreiber verantwortlich; auf ihre Inhalte hat der Betreiber dieser Seite keinen Einfluss.</p>
-<p>Gespeicherte Daten (Statistik, Einstellungen, Sicherungscode) liegen nur in deinem Browser. Für ihren Verlust, etwa durch Löschen der Website-Daten, wird nicht gehaftet. Bei sehr lauter Wiedergabe besteht die Gefahr von Hörschäden: Stelle die Lautstärke bitte moderat ein.</p>
-<h2>Klänge und Quellen</h2>
+<p>Für die kostenlose Nutzung ist die Haftung im gesetzlich zulässigen Umfang ausgeschlossen. Das gilt nicht für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit und nicht, soweit das Gesetz zwingend etwas anderes vorschreibt, etwa bei Vorsatz oder grober Fahrlässigkeit. Für das Abo gelten die AGB. Für verlinkte externe Seiten sind ausschließlich deren Betreiber verantwortlich.</p>
+<p>Bei sehr lauter Wiedergabe besteht die Gefahr von Hörschäden. Stelle die Lautstärke bitte moderat ein.</p>
+
+<h2 id="lg-quellen" tabindex="-1">Klänge und Quellen</h2>
 <p>Der Streicher-Klang verwendet Einzeltonaufnahmen aus dem „FluidR3 GM“-Soundfont (Frank Wen), lizenziert unter Creative Commons Namensnennung 3.0 (<a href="https://creativecommons.org/licenses/by/3.0/us/" target="_blank" rel="noopener">CC BY 3.0</a>), in der Aufbereitung des Projekts „midi-js-soundfonts“ von Benjamin Gleitzman (<a href="https://github.com/gleitz/midi-js-soundfonts" target="_blank" rel="noopener">github.com/gleitz/midi-js-soundfonts</a>, MIT-Lizenz). Die Aufnahmen wurden zugeschnitten, umgestimmt und mit Hall versehen. Der Klavier-Klang beruht auf einer kurzen Klavieraufnahme von „u_hfu8vef624“ aus der Pixabay-Audiothek (<a href="https://pixabay.com/service/license-summary/" target="_blank" rel="noopener">Pixabay-Inhaltslizenz</a>), die zugeschnitten und im Browser umgestimmt wird. Alle anderen Klänge, auch der Stampf-Klang bei Rhythmusübungen, werden im Browser erzeugt.</p>
 <p>Die QR-Codes zur Übertragung des Lernstands erzeugt die Bibliothek „QRCode for JavaScript“ von Kazuhiko Arase (MIT-Lizenz). „QR Code“ ist eine eingetragene Marke der DENSO WAVE INCORPORATED. Die „Übungsmelodien Moll 1 bis 5“ sind eigene Kompositionen für diese Seite. Die übrigen Melodien sind Volkslieder oder gemeinfreie Werke; die Notenfassungen sind Kurzfassungen und können von gedruckten Ausgaben abweichen.</p>
-<h2>Datenschutz</h2>
-<p>Die Seite hat kein Tracking. Ohne Anmeldung werden deine Statistik, dein Tagesziel und deine Einstellungen (Stufe, Bereiche, Hörlimit, Klang) nur im Speicher deines Browsers (Local Storage) auf deinem Gerät abgelegt und nicht an einen Server geschickt. Die Töne werden in deinem Browser abgespielt.</p>
-<p>Optionales Konto: Du kannst dich freiwillig mit einem Google-Konto anmelden, um deinen Lernstand auf mehreren Geräten abzugleichen. Dafür nutzt die Seite „Firebase Authentication“ und „Cloud Firestore“ von Google (Google Ireland Limited, Irland, und Google LLC, USA). Die Datenbank liegt in der EU (Region eur3). Verarbeitet werden deine Google-Konto-Kennung, deine E-Mail-Adresse und dein Lernstand (Statistik, Einstellungen, eigene Karten) sowie technisch notwendige Daten wie die IP-Adresse. Zweck ist die Anmeldung und der Geräteabgleich; Rechtsgrundlage ist die Vertragserfüllung bzw. Nutzung des Kontos (Art. 6 Abs. 1 lit. b DSGVO). Erst wenn du auf „Anmelden“ klickst, werden Skripte von gstatic.com (Google) geladen und Daten an Google übertragen. Die Anmeldung ist ab 14 Jahren möglich; jüngere Nutzer brauchen die Zustimmung der Eltern. Mit „Abmelden“ trennst du das Gerät, mit „Konto und Cloud-Daten löschen“ im Konto-Fenster entfernst du dein Konto und den Cloud-Stand dauerhaft. Für Lehrer-Lizenzen speichert die Seite zusätzlich den Namen der Lizenz, die Laufzeit und die E-Mail-Adressen der berechtigten Lehrer (Rechtsgrundlage: Vertrag bzw. berechtigtes Interesse an der Verwaltung der Lizenz, Art. 6 Abs. 1 lit. b und f DSGVO). Es wird kein Google Analytics verwendet. Sobald eine Übung mit Tageslimit angezeigt wird (auch die beim Öffnen der Seite), fragt die Seite bei Google (Cloud Firestore) einen Schalter ab, ob das Tageslimit gilt; dabei wird deine IP-Adresse übertragen.</p>
-<p>Lizenzanfrage: Wenn du das Formular „Lizenz anfragen“ absendest, werden deine Angaben (Name der Schule oder Lehrkraft, E-Mail-Adressen, Anmerkung) über den Dienst Web3Forms (USA) per E-Mail an den Betreiber geschickt und nur zur Bearbeitung der Anfrage verwendet.</p>
-<p>Kurse: Lehrkräfte mit Lizenz können Kurse anlegen. Wer einem Kurs beitritt (mit Google oder als anonymer Gast), gibt ein Kürzel oder einen Vornamen an. Die Lehrkraft sieht dieses Kürzel und die Ergebnisse der Hausübungen (Punkte, Prozent, Datum). Die Daten liegen in Cloud Firestore von Google. Du kannst jederzeit unter „Kurse“ den Kurs verlassen. Dann wird dein Eintrag aus der Mitgliederliste entfernt. Verwende keinen vollen Namen. Unter 14 Jahren ist die Zustimmung der Eltern nötig.</p>
-<p>Bei der Übung „Singen und Nachspielen“ wird das Mikrofon nur benutzt, um die Tonhöhe live zu erkennen. Es wird nichts aufgenommen, gespeichert oder übertragen. Ein MIDI-Keyboard wird nur lokal im Browser ausgelesen.</p>
-<p>Feedback: Wenn du im Feedback-Formular auf „Absenden“ drückst, werden deine Nachricht, die Art der Rückmeldung und, wenn du das Häkchen setzt, technische Angaben (Version, Stufe, Übung, Bildschirmgröße, Browser) über den Dienst Web3Forms (Web3Forms, USA) per E-Mail an den Betreiber der Seite weitergeleitet. Ohne Klick auf „Absenden“ wird nichts übertragen. Bitte gib keine persönlichen Daten an. Die Nachrichten werden nur zur Verbesserung der Seite verwendet und danach gelöscht.</p>
-<p>Mit „Zurücksetzen“ in der Statistik oder mit dem Löschen der Website-Daten in deinem Browser entfernst du alles wieder. Der Sicherungscode und die QR-Codes unter „Einstellungen“ enthalten deine Daten (auch eigene Lernkarten) und liegt nur bei dir, solange du ihn nicht weitergibst.</p>
-<p>Beim Aufruf der Seite verarbeitet der Hostinganbieter technisch notwendige Daten (zum Beispiel die IP-Adresse). Die Seite lädt keine Schriften, Skripte oder Bilder von anderen Anbietern nach, sondern verwendet die Schriften deines Geräts. Eine Ausnahme ist das optionale Konto (siehe oben).</p>
 </section></footer>
 </main>
 <script>
@@ -1722,7 +1843,7 @@ function leaveFocus(){stopAudio();try{singRelease()}catch(e){}MIDIH=null;examSto
 document.getElementById("leavebtn").addEventListener("click",e=>{const lb=e.currentTarget;if(EX&&!lb._c){lb._c=1;lb.textContent="Wirklich verlassen? Die Übung wird nicht gewertet.";return}leaveFocus()});
 
 /* Feedback */
-const APPV="137",FEEDBACK_MAIL="",FEEDBACK_KEY="7a9d9366-6e29-479e-9bb4-d63e66945c2a",FEEDBACK_URL="https://api.web3forms.com/submit";
+const APPV="138",FEEDBACK_MAIL="",FEEDBACK_KEY="7a9d9366-6e29-479e-9bb4-d63e66945c2a",FEEDBACK_URL="https://api.web3forms.com/submit";
 function showFeedback(){const w=document.getElementById("welcome");w.replaceChildren();w.hidden=false;const close=()=>{w.hidden=true};
  const ty=h("select",{"aria-label":"Art der Rückmeldung"},...["Fehler melden","Wunsch oder Idee","Lob","Frage"].map(x=>h("option",{value:x},x))),tx=h("textarea",{rows:"5","aria-label":"Deine Nachricht",placeholder:"Was ist dir aufgefallen? Bei einem Fehler hilft es, kurz zu schreiben, was du gemacht hast.",style:"width:100%;max-width:560px"});
  const ck=h("input",{type:"checkbox",checked:""}),msg=h("p",{class:"hint",role:"status"});
@@ -1789,8 +1910,8 @@ function showPaywall(){try{examStop();stopAudio()}catch(e){}const msg=h("p",{cla
   row(btn("Mit Google anmelden","main",()=>{try{leaveFocus()}catch(e){}showAccount()}),btn("Noten lernen (frei)","",()=>go(39,1)),btn("Einstufungstest (frei)","",()=>go(37,1))));return}
  const acc=ACC.user?[]:[btn("Anmelden","",()=>{try{leaveFocus()}catch(e){}showAccount()})];
  panel.replaceChildren(h("h2",{},"Das Tageslimit ist erreicht"),h("p",{},"Du hast heute "+PW_LIMIT+" kostenlose Aufgaben gelöst. Morgen gibt es wieder "+PW_LIMIT+" neue. Der Einstufungstest und „Noten lernen“ sind immer frei."),
-  h("p",{},"Mit dem Abo übst du unbegrenzt in allen Übungen:"),h("ul",{},h("li",{},"4,99 € pro Monat"),h("li",{},"49,99 € pro Jahr (2 Monate geschenkt)")),h("p",{class:"hint"},"Preise inklusive Umsatzsteuer."),
-  row(btn("Abo abschließen","main",()=>{msg.textContent="Der Kauf ist noch nicht freigeschaltet. Die Seite ist noch im Aufbau."}),btn("Noten lernen (frei)","",()=>go(39,1)),btn("Einstufungstest (frei)","",()=>go(37,1)),...acc),msg)}
+  h("p",{},"Mit dem Abo übst du unbegrenzt in allen Übungen:"),h("ul",{},h("li",{},"4,99 € pro Monat"),h("li",{},"49,99 € pro Jahr (2 Monate geschenkt)")),h("p",{class:"hint"},"Endpreise. Als Kleinunternehmer verrechnen wir keine Umsatzsteuer. Kündigung jederzeit zum Ende der Laufzeit."),
+  row(btn("Abo abschließen","main",()=>{try{leaveFocus()}catch(e){}showCheckout()}),btn("Noten lernen (frei)","",()=>go(39,1)),btn("Einstufungstest (frei)","",()=>go(37,1)),...acc),msg)}
 function adminBox(){const fs=ACC.m.fs,u=ACC.user,ref1=fs.doc(ACC.db,"config","app"),ref2=fs.doc(ACC.db,"subs",u.uid);let pOn=false,sOn=false;const st=h("p",{class:"hint",role:"status"},"Lade …"),b1=btn("","",()=>{}),b2=btn("","",()=>{});
  const show=()=>{b1.textContent="Tageslimit für alle: "+(pOn?"AN (ausschalten)":"AUS (einschalten)");b2.textContent="Abo auf meinem Konto: "+(sOn?"AN (ausschalten)":"AUS (einschalten)");st.textContent="Tageslimit "+(pOn?"ist an":"ist aus")+", mein Konto hat "+(sOn?"ein Abo":"kein Abo")+". Besucher sehen Änderungen nach spätestens 10 Minuten oder beim Neuladen."};
  (async()=>{try{const a=await fs.getDoc(ref1),b=await fs.getDoc(ref2);pOn=a.exists()&&a.data().paywall===true;sOn=b.exists()&&b.data().active===true;show()}catch(e){st.textContent=accErr(e)+" Sind die Firestore-Regeln für den Betreiber eingetragen?"}})();
@@ -1827,7 +1948,7 @@ function showLicInfo(){const w=document.getElementById("welcome");w.replaceChild
   h("h3",{},"Zwei Arten"),h("ul",{},h("li",{},h("strong",{},"Schullizenz: "),"Für Musikschulen, Gymnasien und Hochschulen. Eine verantwortliche Person verwaltet die Lehrerliste und trägt Lehrkräfte mit ihrer Google-Adresse ein."),h("li",{},h("strong",{},"Einzel-Lehrer: "),"Für eine Lehrkraft allein. Du wählst, wie viele Schüler du betreuen willst. Je mehr Schüler, desto höher der Preis.")),
   h("h3",{},"Drei Stufen"),h("ul",{},...TIERS.map(t=>h("li",{},h("strong",{},t[1]+": "),({basis:"Lehrkräfte legen Kurse an und stellen Hausübungen. Schüler zahlen für das Üben außerhalb des Kurses selbst (Tageslimit und Abo).",haus:"Wie Basis. Zusätzlich lösen die Schüler die Hausübungen des Kurses ohne Limit und ohne eigenes Abo.",voll:"Das Komplettpaket. Die Schüler üben im Kurs unbegrenzt, auch außerhalb der Hausübungen, ohne eigenes Abo."})[t[0]]))),
   h("h3",{},"Das passiert nach deiner Anfrage"),h("ol",{},h("li",{},"Du füllst das Formular aus. Die Anfrage geht an den Betreiber."),h("li",{},"Du bekommst ein Angebot mit Preis und Laufzeit. Du bezahlst nichts, bevor du zugestimmt hast."),h("li",{},"Nach der Einigung schaltet der Betreiber die Lizenz frei. Das passiert von Hand."),h("li",{},"Die eingetragenen Lehrkräfte melden sich auf der Seite mit ihrer Google-Adresse an. Im Menü erscheint „Lehrer“."),h("li",{},"Du legst einen Kurs an und gibst den Schülern Code, Link oder QR-Code. Dann stellst du Hausübungen oder startest Live-Unterricht.")),
-  h("p",{class:"hint"},"Die Lizenz gilt für den vereinbarten Zeitraum. Danach sind die Lehrerfunktionen gesperrt, bis sie verlängert wird. Die Kurse und Ergebnisse bleiben erhalten. Die Preise stehen noch nicht fest und werden im Angebot genannt (Preise inklusive Umsatzsteuer)."),
+  h("p",{class:"hint"},"Die Lizenz gilt für den vereinbarten Zeitraum. Danach sind die Lehrerfunktionen gesperrt, bis sie verlängert wird. Die Kurse und Ergebnisse bleiben erhalten. Die Preise stehen noch nicht fest und werden im Angebot genannt. Als Kleinunternehmer verrechnen wir keine Umsatzsteuer."),
   row(btn("Lizenz anfragen","main",()=>showLicRequest()),close))}
 function showLicRequest(){const w=document.getElementById("welcome");w.replaceChildren();w.hidden=false;const msg=h("p",{class:"hint",role:"status"});
  const I=(l,a)=>h("input",Object.assign({type:"text","aria-label":l,style:"width:100%;max-width:420px"},a)),nm=I("Name der Schule oder Lehrkraft",{maxlength:"80",placeholder:"Name der Musikschule oder Lehrkraft"}),
@@ -2064,7 +2185,7 @@ function showAccount(){const w=document.getElementById("welcome");w.replaceChild
   if(!u){box.append(h("p",{},"Mit einem Google-Konto kannst du deinen Lernstand (Statistik, Einstellungen, eigene Karten) auf mehreren Geräten abgleichen. Ohne Konto funktioniert die Seite wie bisher."),
    h("p",{class:"hint"},"Beim Anmelden werden Skripte und Daten von Google geladen und dein Lernstand in einer Cloud-Datenbank von Google (Standort EU) gespeichert. Die Anmeldung ist ab 14 Jahren möglich, jüngere brauchen die Zustimmung der Eltern. Mehr dazu unter Datenschutz."),
    row(btn("Mit Google anmelden","main",async()=>{if(!ACC.auth){ACC.msg="Google wird geladen. Klicke in einer Sekunde noch einmal.";draw();accLoad().then(()=>{ACC.msg="Bereit. Klicke jetzt auf „Mit Google anmelden“.";draw()},e=>{ACC.msg=accErr(e);ACC.loading=null;draw()});return}try{const pr=ACC.m.au.signInWithPopup(ACC.auth,new ACC.m.au.GoogleAuthProvider());lsS("gb_acct","1");ACC.msg="Anmeldefenster ist offen …";draw();await pr;ACC.msg=""}catch(e){ACC.msg=accErr(e);lsD("gb_acct")}draw()}),btn("Schließen","",close)))}
-  else{box.append(h("p",{},"Angemeldet als ",h("strong",{},u.isAnonymous?"Gast (nur für Kurse)":(u.email||u.displayName||"Google-Konto")),"."));
+  else{box.append(h("p",{},"Angemeldet als ",h("strong",{},u.isAnonymous?"Gast (nur für Kurse)":(u.email||u.displayName||"Google-Konto")),"."));if(!u.isAnonymous)box.append(aboBox());
    if(ACC.conflict){const c=ACC.conflict;box.append(row(btn("Cloud-Stand übernehmen","main",()=>accApplyCloud(c)),btn("Diesen Stand hochladen","",async()=>{try{ACC.busy=true;await accPush(ACC.m.fs.doc(ACC.db,"users",ACC.user.uid))}catch(e){accSet(accErr(e))}finally{ACC.busy=false}})),h("p",{class:"hint"},"„Cloud-Stand übernehmen“ ersetzt den Lernstand auf diesem Gerät. „Diesen Stand hochladen“ ersetzt den Stand in der Cloud."))}
    box.append(row(btn("Jetzt synchronisieren","",()=>accSync(true)),btn("Abmelden","",async()=>{try{await ACC.m.au.signOut(ACC.auth)}catch(e){}lsD("gb_acct");lsD("gb_syncts");ACC.user=null;ACC.msg="Abgemeldet. Dein Lernstand bleibt auf diesem Gerät.";accNav();draw()}),btn("Schließen","",close)),
     h("p",{class:"hint"},"Änderungen werden automatisch gespeichert, wenn du angemeldet und online bist."));
@@ -4222,7 +4343,7 @@ renderNav();renderPlan();navSum();renderDash();function showWelcome(){const w=do
 function initWelcome(){let seen=false;try{seen=localStorage.getItem("gb_welcome")==="1"}catch(e){}if(seen){document.body.classList.add("seen");return}document.getElementById("plan").open=false;showWelcome()}
 applyRole();initWelcome();try{pwEnsure().then(()=>{const e=document.getElementById("noacct");if(e&&PW.on&&!PW.sub)e.textContent="Für das Üben mit Tageslimit brauchst du ein kostenloses Google-Konto. Einstufungstest, „Noten lernen“ und Kurse gehen auch ohne. "})}catch(e){}try{const km=/^#kurs=([A-Za-z0-9]+)$/.exec(location.hash);if(km)setTimeout(()=>{try{showJoin(km[1])}catch(e){}},200)}catch(e){}try{const hm=/^#set=(.+)$/.exec(location.hash);if(hm&&setDec(decodeURIComponent(hm[1]))){if(!CFG.ar.includes("teilen")){CFG.ar.push("teilen");saveCfg();renderNav()}document.getElementById("welcome").hidden=true;SETPRE=decodeURIComponent(hm[1]);setTimeout(()=>{try{go(38,1)}catch(e){}},150)}}catch(e){}
 document.getElementById("fbbtn").addEventListener("click",()=>showFeedback());document.getElementById("startbtn").addEventListener("click",()=>{showWelcome();document.getElementById("welcome").scrollIntoView({behavior:"smooth",block:"start"})});{const hb=document.getElementById("helpbtn"),hp=document.getElementById("help");hb.addEventListener("click",()=>{hp.hidden=!hp.hidden;hb.setAttribute("aria-expanded",String(!hp.hidden));if(!hp.hidden)hp.scrollIntoView({behavior:"smooth",block:"start"})})}
-{const lb=document.getElementById("legalbtn"),lg=document.getElementById("legal");lb.addEventListener("click",()=>{lg.hidden=!lg.hidden;lb.setAttribute("aria-expanded",String(!lg.hidden));if(!lg.hidden)lg.scrollIntoView({behavior:"smooth",block:"start"})})}{const nd=document.getElementById("navd"),fix=()=>{if(matchMedia("(min-width:700px)").matches)nd.open=true};fix();addEventListener("resize",fix)}try{if(localStorage.getItem("gb_cfg"))document.getElementById("plan").open=false}catch(e){}
+{const nd=document.getElementById("navd"),fix=()=>{if(matchMedia("(min-width:700px)").matches)nd.open=true};fix();addEventListener("resize",fix)}try{if(localStorage.getItem("gb_cfg"))document.getElementById("plan").open=false}catch(e){}
 const sm=document.getElementById("smart");sm.checked=SMART;
 sm.addEventListener("change",()=>{SMART=sm.checked;saveSt();smartInfo()});
 document.getElementById("smartreset").addEventListener("click",()=>{for(const k in ST)delete ST[k];for(const k in LT)delete LT[k];for(const k in WK)delete WK[k];saveWk();saveSt();saveLt();smartInfo()});
@@ -4259,6 +4380,85 @@ $("brand").addEventListener("click",e=>{e.preventDefault();closeAll();scrollTo({
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&(!dl.hidden||menu.classList.contains("open"))){const wasDD=!dl.hidden;closeAll();(wasDD?dd:bg).focus()}});
 document.addEventListener("click",e=>{if(!dl.hidden&&!e.target.closest(".dd"))closeAll()});
 })();
+</script>
+<script>
+/* ===== Abo, Rechtliches, Startseite (v138) =====
+   EINSTELLUNGEN – hier trägst du später die Werte ein:
+   BIZ.gewerbe: true, sobald das Gewerbe angemeldet ist (zeigt Gewerbe-Angaben im Impressum).
+   PAY.monat / PAY.jahr: die Stripe-"Payment Links" (https://buy.stripe.com/...).
+   PAY.portal: der Link zum Stripe-Kundenportal (https://billing.stripe.com/p/login/...). */
+const BIZ={gewerbe:true};
+const PAY={monat:"",jahr:"",portal:""};
+
+function bizApply(){document.querySelectorAll("[data-biz]").forEach(e=>{e.hidden=(e.dataset.biz==="on")!==BIZ.gewerbe})}
+function openLegal(id){const lg=document.getElementById("legal"),b=document.getElementById("legalbtn");lg.hidden=false;if(b)b.setAttribute("aria-expanded","true");const t=document.getElementById(id||"lg-impressum");if(t){t.scrollIntoView({behavior:"smooth",block:"start"});try{t.focus({preventScroll:true})}catch(e){}}}
+function wShell(){try{document.body.classList.remove("focus","fxset");const lv=document.getElementById("leave");if(lv)lv.hidden=true}catch(e){}const w=document.getElementById("welcome");w.replaceChildren();w.hidden=false;setTimeout(()=>w.scrollIntoView({behavior:"smooth",block:"start"}),30);return w}
+const lgLink=(txt,id)=>{const a=h("a",{href:"#"+id},txt);a.addEventListener("click",ev=>{ev.preventDefault();openLegal(id)});return a};
+
+/* --- Abo abschließen --- */
+const PLANS={monat:{n:"Monatsabo",p:"4,99 €",per:"pro Monat",lz:"1 Monat, verlängert sich jeweils um 1 Monat"},jahr:{n:"Jahresabo",p:"49,99 €",per:"pro Jahr",lz:"1 Jahr, verlängert sich jeweils um 1 Jahr"}};
+function showCheckout(pre){const w=wShell(),close=btn("Abbrechen","",()=>{w.hidden=true});let plan=pre==="jahr"?"jahr":"monat";
+ const u=(typeof ACC!=="undefined"&&ACC.user&&!ACC.user.isAnonymous)?ACC.user:null;
+ if(!u){w.append(h("h2",{},"Abo abschließen"),h("p",{},"Das Abo gilt für dein Google-Konto. Melde dich bitte zuerst an, dann geht es hier weiter."),row(btn("Mit Google anmelden","main",()=>{try{showAccount()}catch(e){}}),close));return}
+ const msg=h("p",{class:"hint",role:"status"}),sum=h("dl",{class:"cosum"});
+ const pick=h("div",{class:"coplans",role:"radiogroup","aria-label":"Abo wählen"});
+ const draw=()=>{pick.replaceChildren(...Object.keys(PLANS).map(k=>{const P=PLANS[k],b=h("button",{type:"button",class:"coplan"+(plan===k?" on":""),role:"radio","aria-checked":String(plan===k),onclick:()=>{plan=k;draw()}},h("strong",{},P.n),h("span",{class:"copr"},P.p),h("span",{class:"hint"},P.per+(k==="jahr"?", 2 Monate geschenkt":"")));return b}));
+  const P=PLANS[plan],I=(a,b)=>[h("dt",{},a),h("dd",{},b)];
+  sum.replaceChildren(...I("Leistung","Unbegrenzt üben in allen Übungen, ohne Tageslimit"),...I("Preis",P.p+" "+P.per+" (Endpreis)"),...I("Laufzeit",P.lz),...I("Kündigung","Jederzeit zum Ende der laufenden Laufzeit, im Konto unter „Abo verwalten oder kündigen“"),...I("Konto",u.email||"Google-Konto"),...I("Verkäufer","Nikolaus Netzer, Innsbruck"),...I("Bezahlung","Im Voraus über Stripe (Karte und weitere Zahlungsarten)"))};
+ const C=(id,...t)=>{const i=h("input",{type:"checkbox",id});return [i,h("label",{class:"cochk",for:id},i,h("span",{},...t))]};
+ const [c1,l1]=C("co_agb","Ich habe die ",lgLink("AGB","lg-agb")," und die ",lgLink("Rücktrittsbelehrung","lg-ruecktritt")," gelesen und akzeptiere die AGB.");
+ const [c2,l2]=C("co_start","Ich verlange ausdrücklich, dass das Abo sofort beginnt, also schon vor Ablauf der 14-tägigen Rücktrittsfrist. Mir ist bekannt, dass ich bei einem Rücktritt einen anteiligen Betrag für die Zeit bis zum Rücktritt zahle.");
+ const [c3,l3]=C("co_age","Ich bin mindestens 18 Jahre alt oder meine Eltern sind mit dem Abo einverstanden.");
+ const buy=btn("Zahlungspflichtig bestellen","main",()=>{if(!c1.checked||!c2.checked||!c3.checked){msg.textContent="Bitte bestätige alle drei Punkte, dann geht es weiter.";return}
+  const link=PAY[plan];if(!link){msg.textContent="Die Bezahlung ist noch nicht freigeschaltet. Du hast nichts bestellt und zahlst nichts.";return}
+  msg.textContent="Du wirst zur Bezahlseite von Stripe weitergeleitet …";location.href=link+(link.includes("?")?"&":"?")+"client_reference_id="+encodeURIComponent(u.uid)+"&prefilled_email="+encodeURIComponent(u.email||"")});
+ draw();w.append(h("h2",{},"Abo abschließen"),h("p",{},"Wähle dein Abo:"),pick,h("h3",{},"Deine Bestellung"),sum,h("p",{class:"hint"},"Als Kleinunternehmer verrechnen wir keine Umsatzsteuer. Es fallen keine weiteren Kosten an."),l1,l2,l3,row(buy,close),msg,h("p",{class:"hint"},"Nach dem Klick gibst du deine Zahlungsdaten auf der sicheren Bezahlseite von Stripe ein. Erst dort schließt du die Bestellung ab. Wir sehen deine Kartendaten nie."))}
+
+/* --- Abo-Bereich im Konto --- */
+function aboBox(){const has=typeof PW!=="undefined"&&PW.sub,msg=h("p",{class:"hint",role:"status"});
+ const manage=btn("Abo verwalten oder kündigen","",()=>{if(!PAY.portal){msg.textContent="Die Abo-Verwaltung wird mit dem Start des Abos freigeschaltet. Kündigen kannst du bis dahin per E-Mail an gehoerbildungueeben@gmail.com.";return}const e=ACC.user&&ACC.user.email;location.href=PAY.portal+(e?(PAY.portal.includes("?")?"&":"?")+"prefilled_email="+encodeURIComponent(e):"")});
+ return h("div",{class:"abobox"},h("h3",{},"Abo"),h("p",{},has?"Dein Abo ist aktiv. Du übst ohne Tageslimit.":"Du hast kein Abo. Mit Google-Konto bekommst du jeden Tag 5 kostenlose Aufgaben."),row(...(has?[]:[btn("Abo abschließen","main",()=>showCheckout())]),manage,btn("Vertrag widerrufen","",()=>showWiderruf())),msg)}
+
+/* --- Vertrag widerrufen (§ 13a FAGG) --- */
+function showWiderruf(){const w=wShell(),close=btn("Schließen","",()=>{w.hidden=true});
+ const u=(typeof ACC!=="undefined"&&ACC.user&&!ACC.user.isAnonymous)?ACC.user:null;
+ const F=(lab,el)=>h("label",{class:"wrf"},h("span",{},lab),el);
+ const nm=h("input",{type:"text",maxlength:"100",autocomplete:"name"}),em=h("input",{type:"email",maxlength:"120",autocomplete:"email",value:u&&u.email||""}),
+  ab=h("select",{},h("option",{value:"Monatsabo"},"Monatsabo"),h("option",{value:"Jahresabo"},"Jahresabo")),dt=h("input",{type:"date"}),nr=h("input",{type:"text",maxlength:"80",placeholder:"steht in der Bestätigungs-E-Mail"}),
+  msg=h("p",{class:"hint",role:"status"});
+ const step1=()=>{w.replaceChildren(h("h2",{},"Vertrag widerrufen"),h("p",{},"Hier erklärst du den Rücktritt von deinem Abo innerhalb der 14-tägigen Frist. Du musst keinen Grund angeben."),
+  F("Dein Name",nm),F("E-Mail-Adresse, mit der du bestellt hast",em),F("Welches Abo?",ab),F("Bestellt am (falls bekannt)",dt),F("Bestellnummer (falls bekannt)",nr),
+  row(btn("Weiter","main",()=>{if(nm.value.trim().length<2||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em.value.trim())){msg.textContent="Bitte gib deinen Namen und eine gültige E-Mail-Adresse an. An diese Adresse schicken wir die Eingangsbestätigung.";return}step2()}),close),msg,
+  h("p",{class:"hint"},"Mehr dazu in der ",lgLink("Rücktrittsbelehrung","lg-ruecktritt"),". Kündigen (zum Ende der Laufzeit, ohne Rückzahlung) kannst du im Konto unter „Abo verwalten oder kündigen“."))};
+ const step2=()=>{const d=[["Name",nm.value.trim()],["E-Mail",em.value.trim()],["Vertrag",ab.value],["Bestellt am",dt.value?new Date(dt.value).toLocaleDateString("de-AT"):"nicht angegeben"],["Bestellnummer",nr.value.trim()||"nicht angegeben"]];
+  const send=btn("Widerruf bestätigen","main",async()=>{send.disabled=true;msg.textContent="Wird gesendet …";const t=new Date(),ts=t.toLocaleString("de-AT",{dateStyle:"long",timeStyle:"medium"});
+   const txt="Hiermit widerrufe ich den von mir abgeschlossenen Vertrag über die Erbringung der folgenden Dienstleistung: "+ab.value+" (Gehörbildung üben).\n\n"+d.map(x=>x[0]+": "+x[1]).join("\n")+"\nKonto-Kennung: "+(u?u.uid:"nicht angemeldet")+"\nAbgesendet: "+ts;
+   try{const r=await fetch(FEEDBACK_URL,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({access_key:FEEDBACK_KEY,subject:"WIDERRUF: "+ab.value+" von "+d[0][1],from_name:"Gehörbildung-Seite",replyto:d[1][1],message:txt,botcheck:""})});let j={};try{j=await r.json()}catch(e){}if(!r.ok||j.success===false)throw 0;done(txt,ts)}
+   catch(e){send.disabled=false;msg.replaceChildren("Der Widerruf konnte nicht gesendet werden. Bitte schick ihn per E-Mail, das gilt genauso: ",h("a",{href:"mailto:gehoerbildungueeben@gmail.com?subject="+encodeURIComponent("Widerruf "+ab.value)+"&body="+encodeURIComponent(txt)},"E-Mail mit Widerruf öffnen"),".")}});
+  w.replaceChildren(h("h2",{},"Widerruf prüfen"),h("dl",{class:"cosum"},...d.flatMap(x=>[h("dt",{},x[0]),h("dd",{},x[1])])),h("p",{},"Mit „Widerruf bestätigen“ trittst du von diesem Vertrag zurück."),row(send,btn("Zurück","",step1)),msg)};
+ const done=(txt,ts)=>{const dl=btn("Bestätigung speichern","",()=>{const a=h("a",{href:URL.createObjectURL(new Blob(["Eingangsbestätigung Widerruf\n\n"+txt+"\n\nEingegangen: "+ts+"\n"],{type:"text/plain"})),download:"Widerruf-Bestaetigung.txt"});document.body.append(a);a.click();a.remove()});
+  w.replaceChildren(h("h2",{},"Widerruf eingegangen"),h("p",{},"Dein Widerruf ist am ",h("strong",{},ts)," bei uns eingegangen. Wir schicken dir eine Eingangsbestätigung an ",h("strong",{},em.value.trim()),". Bereits bezahltes Geld bekommst du spätestens 14 Tage nach Eingang zurück, abzüglich eines anteiligen Betrags für die Zeit, in der das Abo schon lief."),h("pre",{class:"wrtxt"},txt),row(dl,close))};
+ step1()}
+
+/* --- Startseite: Hörprobe --- */
+(()=>{const box=()=>document.getElementById("hdemo");let cur=null,ok=0,n=0,busy=0;
+ const NM={dur:"Dur",moll:"Moll"};
+ const keys=()=>{const k=document.getElementById("hkeys");if(!k||k.childElementCount)return k;const white=[0,2,4,5,7,9,11];for(let m=48;m<72;m++){const b=[1,3,6,8,10].includes(m%12);k.append(h("i",{class:b?"bk":"wk","data-m":m,style:b?"left:calc("+((Math.floor((m-48)/12)*7+white.filter(x=>x<m%12).length))+" * (100% / 14) - 100% / 56)":""}))}return k};
+ const light=on=>{const k=keys();if(!k)return;k.querySelectorAll("i").forEach(i=>i.classList.toggle("on",!!on&&on.includes(+i.dataset.m)))};
+ const newQ=()=>{const r=48+R(10),q=R(2)?"dur":"moll";cur={q,ns:[r,r+(q==="dur"?4:3),r+7],done:0}};
+ const play=()=>{if(!cur)newQ();try{stopAudio();const c=ac(),t=c.currentTime+.06;cur.ns.forEach((m,i)=>tone(m,t+i*.32,2.6-i*.32));cur.ns.forEach(m=>tone(m,t+1.15,2))}catch(e){}const p=document.getElementById("hplay");p.classList.add("on");clearTimeout(busy);busy=setTimeout(()=>p.classList.remove("on"),2600);document.getElementById("hans").hidden=false};
+ const answer=a=>{if(!cur||cur.done)return;cur.done=1;n++;const r=a===cur.q;if(r)ok++;const f=document.getElementById("hfb");f.className="hfb "+(r?"ok":"bad");
+  f.textContent=(r?"Richtig! ":"Knapp daneben. ")+"Das war ein "+NM[cur.q]+"-Dreiklang."+(n>1?" ("+ok+" von "+n+")":"");light(cur.ns);document.getElementById("hnext").hidden=false;document.getElementById("hmore").hidden=n<2};
+ document.addEventListener("DOMContentLoaded",()=>{if(!box())return;keys();
+  document.getElementById("hplay").addEventListener("click",play);
+  document.querySelectorAll("#hans [data-a]").forEach(b=>b.addEventListener("click",()=>answer(b.dataset.a)));
+  document.getElementById("hnext").addEventListener("click",()=>{newQ();light(null);const f=document.getElementById("hfb");f.textContent="";f.className="hfb";document.getElementById("hnext").hidden=true;play()});
+  document.getElementById("htest").addEventListener("click",()=>{try{go(37,1);document.getElementById("main").scrollIntoView({behavior:"smooth"})}catch(e){}});
+  document.getElementById("hmore").addEventListener("click",()=>{try{go(37,1);document.getElementById("main").scrollIntoView({behavior:"smooth"})}catch(e){}});
+  document.getElementById("hheute").addEventListener("click",()=>{try{go(5,1);document.getElementById("main").scrollIntoView({behavior:"smooth"})}catch(e){}});
+  bizApply();{const ab=document.getElementById("appbar"),setH=()=>{try{const st=getComputedStyle(ab).position;document.documentElement.style.setProperty("--abh",(st==="sticky"||st==="fixed"?ab.offsetHeight:0)+"px")}catch(e){}};setH();addEventListener("resize",setH)}
+  document.querySelectorAll("[data-lg]").forEach(b=>b.addEventListener("click",ev=>{ev.preventDefault();openLegal(b.dataset.lg)}));
+  document.querySelectorAll("[data-widerruf]").forEach(b=>b.addEventListener("click",()=>showWiderruf()))})})();
 </script>
 </body>
 </html>
