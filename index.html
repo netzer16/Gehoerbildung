@@ -2,12 +2,19 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<script>(function(){var h=location.hostname;if(/workers\.dev$|github\.io$/.test(h)){location.replace("https://gehoerbildungueben.com/"+location.search+location.hash)}})()</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gehörbildung üben: Intervalle, Akkorde, Diktat, Harmonielehre</title>
-<meta name="description" content="Gehörbildung online üben: Intervalle, Akkorde, Skalen, Rhythmus- und Melodiediktat, Harmonielehre und Noten lernen. Für Musikschule, Musikgymnasium und Aufnahmeprüfung an der Uni, mit Einstufungstest und Lernplan.">
-<meta property="og:type" content="website"><meta property="og:locale" content="de_AT"><meta property="og:title" content="Gehörbildung üben"><meta property="og:description" content="Gehörbildung online üben: Intervalle, Akkorde, Skalen, Rhythmus- und Melodiediktat, Harmonielehre und Noten lernen. Für Musikschule, Musikgymnasium und Aufnahmeprüfung an der Uni, mit Einstufungstest und Lernplan.">
-<meta name="twitter:card" content="summary"><meta name="theme-color" content="#0b1033">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Gehörbildung üben","applicationCategory":"EducationalApplication","inLanguage":"de","description":"Gehörbildung online üben: Intervalle, Akkorde, Skalen, Rhythmus- und Melodiediktat, Harmonielehre und Noten lernen. Für Musikschule, Musikgymnasium und Aufnahmeprüfung an der Uni, mit Einstufungstest und Lernplan.","audience":{"@type":"EducationalAudience","educationalRole":"student"}}</script>
+<title>Gehörbildung üben – kostenlos online: Intervalle, Akkorde, Diktat</title>
+<meta name="description" content="Kostenlos Gehörbildung online üben: Intervalle, Akkorde, Skalen, Rhythmus- und Melodiediktat, Harmonielehre und Noten lernen. Für Musikschule, Musikgymnasium und Aufnahmeprüfung, mit Einstufungstest und Lernplan.">
+<link rel="canonical" href="https://gehoerbildungueben.com/">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f2a8a'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23f2b24a' font-family='sans-serif'%3E%E2%99%AA%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:locale" content="de_AT"><meta property="og:site_name" content="Gehörbildung üben"><meta property="og:url" content="https://gehoerbildungueben.com/">
+<meta property="og:title" content="Gehörbildung üben – dein Gehör, prüfungsfit"><meta property="og:description" content="Kostenlos Gehörbildung online üben: Intervalle, Akkorde, Skalen, Rhythmus- und Melodiediktat, Harmonielehre und Noten lernen. Für Musikschule, Musikgymnasium und Aufnahmeprüfung, mit Einstufungstest und Lernplan.">
+<meta property="og:image" content="https://gehoerbildungueben.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Gehörbildung üben: Dein Gehör, prüfungsfit.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://gehoerbildungueben.com/og.png"><meta name="theme-color" content="#0b1033">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Gehörbildung üben","url":"https://gehoerbildungueben.com/","applicationCategory":"EducationalApplication","operatingSystem":"Web","inLanguage":"de","isAccessibleForFree":true,"image":"https://gehoerbildungueben.com/og.png","description":"Kostenlos Gehörbildung online üben: Intervalle, Akkorde, Skalen, Rhythmus- und Melodiediktat, Harmonielehre und Noten lernen. Für Musikschule, Musikgymnasium und Aufnahmeprüfung, mit Einstufungstest und Lernplan.","audience":{"@type":"EducationalAudience","educationalRole":"student"}}</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
 :root{/* Layout: indigo Notenpult-Band mit Notenlinien-Motiv, Tab-Leiste mit Nummern, Übungskarte auf Papier mit weichem Schatten. */
@@ -1856,7 +1863,7 @@ function leaveFocus(){stopAudio();try{singRelease()}catch(e){}MIDIH=null;examSto
 document.getElementById("leavebtn").addEventListener("click",e=>{const lb=e.currentTarget;if(EX&&!lb._c){lb._c=1;lb.textContent="Wirklich verlassen? Die Übung wird nicht gewertet.";return}leaveFocus()});
 
 /* Feedback */
-const APPV="139",FEEDBACK_MAIL="",FEEDBACK_KEY="7a9d9366-6e29-479e-9bb4-d63e66945c2a",FEEDBACK_URL="https://api.web3forms.com/submit";
+const APPV="140",FEEDBACK_MAIL="",FEEDBACK_KEY="7a9d9366-6e29-479e-9bb4-d63e66945c2a",FEEDBACK_URL="https://api.web3forms.com/submit";
 function fbChips(sel){const bs=[...sel.options].map(o=>{const b=h("button",{type:"button",class:"fbchip"+(o.value===sel.value?" on":""),role:"radio","aria-checked":String(o.value===sel.value)},o.value);b.addEventListener("click",()=>{sel.value=o.value;bs.forEach(x=>{const on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-checked",String(on))})});return b});return h("div",{class:"fbchips",role:"radiogroup","aria-label":"Art der Rückmeldung"},...bs,sel)}
 function showFeedback(){const w=document.getElementById("welcome");w.replaceChildren();w.hidden=false;const close=()=>{w.hidden=true};
  const ty=h("select",{"aria-label":"Art der Rückmeldung"},...["Fehler melden","Wunsch oder Idee","Lob","Frage"].map(x=>h("option",{value:x},x))),tx=h("textarea",{rows:"5",class:"fbtext",placeholder:"Was ist dir aufgefallen? Bei einem Fehler hilft es, kurz zu schreiben, was du gemacht hast."});
