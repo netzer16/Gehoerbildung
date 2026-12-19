@@ -322,6 +322,17 @@ body.seen .hero h1{font-size:clamp(30px,4.6vw,44px);margin-bottom:6px}
 .legal h2{scroll-margin-top:calc(var(--abh,0px) + 14px);margin-top:28px}.legal h2:first-of-type{margin-top:8px}.legal h3{font-size:16px;margin:16px 0 4px}.legal p{line-height:1.6}
 .lgtoc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}.lgtoc button{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:5px 12px;font:inherit;font-size:14px;cursor:pointer}
 [data-abo][hidden],[data-free][hidden],[data-biz][hidden]{display:none!important}
+#welcome textarea,#welcome select,#welcome input[type=text],#welcome input[type=email],#welcome input[type=date]{font:inherit;font-size:16px;font-weight:400;line-height:1.5;color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:14px;padding:11px 14px;box-sizing:border-box;-webkit-appearance:none;appearance:none;transition:border-color .15s,box-shadow .15s}
+#welcome textarea{display:block;width:100%;max-width:620px;min-height:140px;resize:vertical;margin:6px 0 4px}
+#welcome textarea::placeholder,#welcome input::placeholder{color:var(--mute2);opacity:.8}
+#welcome textarea:focus,#welcome select:focus,#welcome input:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 22%,transparent)}
+#welcome select{padding-right:38px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%237a82a8' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;min-height:44px}
+#welcome input[type=checkbox]{accent-color:var(--acc)}
+.fblab{display:block;font-weight:700;margin:16px 0 6px}
+.fbchips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 4px}.fbchips select{display:none!important}
+.fbchip{border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:8px 16px;min-height:40px;font:inherit;font-weight:600;cursor:pointer}
+.fbchip:hover{border-color:var(--acc)}.fbchip.on{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.fbchip:focus-visible{outline:3px solid color-mix(in srgb,var(--acc) 40%,transparent);outline-offset:2px}
 mark.todo{background:#ffe08a;color:#3a2a00;border-radius:4px;padding:0 4px}
 .lgform{border:1px dashed var(--line);border-radius:12px;padding:4px 16px;margin:8px 0;background:var(--paper)}
 .coplans{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:8px 0 14px;max-width:560px}
@@ -1846,8 +1857,9 @@ document.getElementById("leavebtn").addEventListener("click",e=>{const lb=e.curr
 
 /* Feedback */
 const APPV="139",FEEDBACK_MAIL="",FEEDBACK_KEY="7a9d9366-6e29-479e-9bb4-d63e66945c2a",FEEDBACK_URL="https://api.web3forms.com/submit";
+function fbChips(sel){const bs=[...sel.options].map(o=>{const b=h("button",{type:"button",class:"fbchip"+(o.value===sel.value?" on":""),role:"radio","aria-checked":String(o.value===sel.value)},o.value);b.addEventListener("click",()=>{sel.value=o.value;bs.forEach(x=>{const on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-checked",String(on))})});return b});return h("div",{class:"fbchips",role:"radiogroup","aria-label":"Art der Rückmeldung"},...bs,sel)}
 function showFeedback(){const w=document.getElementById("welcome");w.replaceChildren();w.hidden=false;const close=()=>{w.hidden=true};
- const ty=h("select",{"aria-label":"Art der Rückmeldung"},...["Fehler melden","Wunsch oder Idee","Lob","Frage"].map(x=>h("option",{value:x},x))),tx=h("textarea",{rows:"5","aria-label":"Deine Nachricht",placeholder:"Was ist dir aufgefallen? Bei einem Fehler hilft es, kurz zu schreiben, was du gemacht hast.",style:"width:100%;max-width:560px"});
+ const ty=h("select",{"aria-label":"Art der Rückmeldung"},...["Fehler melden","Wunsch oder Idee","Lob","Frage"].map(x=>h("option",{value:x},x))),tx=h("textarea",{rows:"5",class:"fbtext",placeholder:"Was ist dir aufgefallen? Bei einem Fehler hilft es, kurz zu schreiben, was du gemacht hast."});
  const ck=h("input",{type:"checkbox",checked:""}),msg=h("p",{class:"hint",role:"status"});
  const body=()=>{let t=tx.value.trim();if(ck.checked){let m="";try{m=String(MODES[mode][0]).replace(/&shy;/g,"")}catch(e){}t+="\n\n--\nTechnische Infos: Version "+APPV+", Stufe "+setLvN(CFG.lvl)+", Übung "+m+", Bildschirm "+innerWidth+"x"+innerHeight+", "+navigator.userAgent.slice(0,120)}return t};
  const subj=()=>"Gehörbildung: "+ty.value;
@@ -1859,7 +1871,7 @@ function showFeedback(){const w=document.getElementById("welcome");w.replaceChil
   catch(e){send.disabled=false;msg.textContent="Das Senden hat nicht geklappt. Du kannst den Text kopieren und anders schicken."}});
  const mail=btn("E-Mail schreiben","main",()=>{if(!tx.value.trim()){msg.textContent="Schreibe zuerst deine Nachricht.";return}location.href="mailto:"+FEEDBACK_MAIL+"?subject="+encodeURIComponent(subj())+"&body="+encodeURIComponent(body())});
  const cp=btn("Text kopieren",(FEEDBACK_MAIL||FEEDBACK_KEY)?"":"main",async()=>{if(!tx.value.trim()){msg.textContent="Schreibe zuerst deine Nachricht.";return}try{await navigator.clipboard.writeText(subj()+"\n\n"+body());msg.textContent="Kopiert. Schicke den Text per Nachricht oder E-Mail."}catch(e){msg.textContent="Kopieren nicht möglich. Markiere den Text und kopiere ihn selbst."}});
- w.append(h("h2",{},"Feedback"),h("p",{},"Danke, dass du mithilfst, die Seite besser zu machen."),h("p",{},h("label",{},"Art: ",ty)),h("p",{},h("label",{},"Nachricht:",h("br"),tx)),h("p",{},h("label",{},ck," Technische Infos anhängen (Version, Stufe, Übung, Browser)")),
+ w.append(h("h2",{},"Feedback"),h("p",{},"Danke, dass du mithilfst, die Seite besser zu machen."),h("p",{class:"fblab"},"Worum geht es?"),fbChips(ty),h("label",{class:"fblab"},"Deine Nachricht",tx),h("label",{class:"cochk"},ck,h("span",{},"Technische Infos anhängen (Version, Stufe, Übung, Browser)")),
   row(...(FEEDBACK_KEY?[send]:[]),...(FEEDBACK_MAIL?[mail]:[]),cp,btn("Schließen","",close)),...(FEEDBACK_KEY?[h("p",{class:"hint"},"Mit „Absenden“ geht deine Nachricht direkt an den Betreiber der Seite. Bitte schreibe keine persönlichen Daten wie deinen Namen oder deine Adresse hinein. Mehr dazu unter Datenschutz.")]:FEEDBACK_MAIL?[]:[h("p",{class:"hint"},"Kopiere den Text und schicke ihn der Person, von der du die Seite hast.")]),msg);
  w.scrollIntoView({behavior:"smooth",block:"start"});tx.focus()}
 
