@@ -1,0 +1,23 @@
+# Gehörbildung üben
+
+> Kostenlose deutschsprachige Website zum Üben von Gehörbildung und Musiktheorie im Browser: Intervalle, Akkorde, Skalen, Kadenzen, Rhythmus-, Melodie- und zweistimmige Diktate, Harmonielehre, Noten lesen und Musikkunde. Gedacht für Schülerinnen und Schüler von Musikschulen und Musikgymnasien sowie für die Vorbereitung auf Aufnahmeprüfungen an Musikuniversitäten. Die Nutzung ist kostenlos; für das Speichern des Lernstands ist eine Anmeldung mit einem Google-Konto nötig.
+
+Die Seite läuft komplett im Browser (Handy, Tablet, Laptop), Töne werden direkt abgespielt, jede Antwort bekommt sofort eine Rückmeldung. Betreiber ist eine Privatperson aus Innsbruck (Österreich).
+
+## Funktionen
+
+- [Startseite und alle Übungen](https://gehoerbildungueben.com/): rund 40 Übungen in 6 Schwierigkeitsstufen, von der Musikschule bis zum Studium
+- Einstufungstest: ermittelt das passende Niveau und schlägt passende Übungen vor
+- Lernplan bis zur Prüfung und „Heute üben“-Tagesprogramm
+- Lernkarten (Wiederholung mit Abständen) und Statistik zum eigenen Fortschritt
+- Übungsbereiche: Intervalle hören und bestimmen, Akkorde und Umkehrungen, Dur/Moll und weitere Tongeschlechter, Skalen und Kirchentonarten, Kadenzen, Rhythmusdiktat, Melodiediktat, zweistimmiges Diktat, Notenlesen, Tonarten und Vorzeichen, Harmonielehre, Musikkunde (Epochen, Formen, Fachbegriffe)
+
+## Rechtliches und Kontakt
+
+- [Impressum](https://gehoerbildungueben.com/#impressum)
+- [Datenschutzerklärung](https://gehoerbildungueben.com/#datenschutz)
+- Kontakt: kontakt@gehoerbildungueben.com
+
+## Optional
+
+- Social Media: @gehoerbildungueben auf Instagram, TikTok und YouTube (kurze Hör-Challenges zum Mitraten)
