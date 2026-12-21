@@ -12,6 +12,17 @@ Die Seite läuft komplett im Browser (Handy, Tablet, Laptop), Töne werden direk
 - Lernkarten (Wiederholung mit Abständen) und Statistik zum eigenen Fortschritt
 - Übungsbereiche: Intervalle hören und bestimmen, Akkorde und Umkehrungen, Dur/Moll und weitere Tongeschlechter, Skalen und Kirchentonarten, Kadenzen, Rhythmusdiktat, Melodiediktat, zweistimmiges Diktat, Notenlesen, Tonarten und Vorzeichen, Harmonielehre, Musikkunde (Epochen, Formen, Fachbegriffe)
 
+## Themenseiten
+
+- [Intervalle hören üben](https://gehoerbildungueben.com/intervalle-ueben): Intervalle mit Merkliedern und Hörtipps
+- [Akkorde hören üben](https://gehoerbildungueben.com/akkorde-hoeren): Dreiklänge, Umkehrungen, Septakkorde
+- [Kadenzen hören üben](https://gehoerbildungueben.com/kadenzen-hoeren): Funktionen, Stufen, Schlussarten
+- [Rhythmusdiktat üben](https://gehoerbildungueben.com/rhythmusdiktat): Vorgehen und typische Stolpersteine
+- [Melodiediktat üben](https://gehoerbildungueben.com/melodiediktat): Schritt-für-Schritt-Anleitung
+- [Noten lernen und lesen](https://gehoerbildungueben.com/noten-lernen): Notennamen, Schlüssel, Vorzeichen
+- [Übertrittsprüfung an der Musikschule](https://gehoerbildungueben.com/uebertrittspruefung-musikschule): Vorbereitung auf Musikkunde und Gehörbildung
+- [Aufnahmeprüfung Gehörbildung](https://gehoerbildungueben.com/aufnahmepruefung-gehoerbildung): Vorbereitung auf die Prüfung an Musikuniversitäten
+
 ## Rechtliches und Kontakt
 
 - [Impressum](https://gehoerbildungueben.com/#impressum)
